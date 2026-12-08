@@ -144,7 +144,7 @@ Pro výklad platí toto pořadí:
 |---|---|---|
 | **Metodický pokyn poskytovatelům zdravotních služeb k problematice umělé inteligence pro klinickou praxi, verze 2.0** (Věstník MZd č. 13/2026 z 22. 10. 2026; navazuje na verzi 1.0, Věstník č. 20/2025) | doporučující | zásady FUTURE-AI; povinné posouzení dodavatele před pořízením; transparentnost vůči uživatelům a pacientům; pravidla off-label; provozní a auditní záznamy; záznam ve zdravotnické dokumentaci; AI Officer; FRIA; AI jako ZP včetně in-house; školení; hlášení incidentů; „Deset základních pravidel" (čl. 5, 6, 8, 12, 16, 17, 19, 20; Přílohy 4 a 6) |
 | **Metodický pokyn pro poskytovatele zdravotních služeb k využívání umělé inteligence** (administrativní praxe; Věstník MZd č. 9/2025 z 25. 6. 2025) | doporučující | pravidla pro administrativní AI, zákaz zadávání osobních údajů do neposouzených nástrojů, zákaz automatizovaného rozhodování bez lidské kontroly, nepoužívání administrativní AI k hodnocení zaměstnanců, školení, vícefaktorová autentizace, používání nemocničních zařízení (čl. 11, 12, 19) |
-| **Resortní strategie AI ve zdravotnictví 2026–2029** (MZd) | strategický dokument | směr vývoje: jednotné minimum AI governance u poskytovatelů, rámec bezpečného klinického použití, AI v oborových doporučených postupech (čl. 21.2) |
+| **Resortní strategie AI ve zdravotnictví 2026–2029** (MZd) | strategický dokument | směr vývoje: jednotné minimum AI governance u poskytovatelů, rámec bezpečného klinického použití, AI v oborových doporučených postupech (čl. 21.3) |
 | **Časté dotazy (FAQ) MZ ČR / NCEZ k AI a inovativním digitálním technologiím** | výkladová pomůcka | status ZP, odpovědnost, informovaný souhlas, kybernetická bezpečnost dodavatelů |
 | **Standardy elektronického zdravotnictví** vydávané MZd podle § 38 odst. 2 písm. c) zákona č. 325/2021 Sb. (zveřejňované ve Věstníku MZd a na ncez.mzcr.cz) | závazné v rozsahu zákona | AI systém, který vytváří nebo zpracovává strukturované záznamy, musí respektovat závazné datové struktury, formáty a číselníky (čl. 8.11) |
 | **Pokyn SÚKL ZP-23** (plnění povinností při používání ZP u poskytovatelů zdravotních služeb, verze 2) | výkladový pokyn dozorového orgánu | evidence, instruktáže a používání ZP včetně zdravotnického softwaru (čl. 8, 19) |
@@ -179,7 +179,7 @@ Pro výklad platí toto pořadí:
 | **Směrnice (EU) 2022/2555 (NIS2)** | provedena ZoKB | čl. 15 |
 | **Nařízení (EU) 2024/2847 (CRA)** | hlášení zranitelností a incidentů výrobci od 11. 9. 2026, plná použitelnost od 11. 12. 2027; **nevztahuje se na výrobky v působnosti MDR/IVDR** | požadavky na dodavatele softwaru, který není ZP (čl. 13.3, 15.5) |
 | **Směrnice (EU) 2024/2853 (PLD)** | transpozice do 9. 12. 2026; vztahuje se na výrobky uvedené na trh nebo do provozu po tomto datu; software včetně AI je výrobkem | čl. 13.5, 17.5 |
-| **Nařízení (EU) 2025/327 (EHDS)** | obecně použitelné od 26. 3. 2027; klíčové části od 26. 3. 2029 a 26. 3. 2031 | sekundární využití zdravotních dat pro výzkum a trénování AI (čl. 9.5, 14.8) |
+| **Nařízení (EU) 2025/327 (EHDS)** | obecně použitelné od 26. 3. 2027; klíčové části od 26. 3. 2029 a 26. 3. 2031 | sekundární využití zdravotních dat pro výzkum a trénování AI (čl. 9.5) |
 | Nařízení (EU) 2023/2854 (akt o datech), nařízení (EU) 2022/868 (akt o správě dat) | přímo použitelná | přístup k datům z připojených prostředků, přenositelnost a změna poskytovatele cloudových služeb (čl. 13.5) |
 | **EN 18286:2026** (systém řízení kvality AI) — první harmonizovaná norma k Aktu o AI (prováděcí rozhodnutí Komise (EU) 2026/2274) | dobrovolná; předpoklad shody s čl. 17 Aktu o AI | požadavek na dodavatele vysoce rizikových AI (čl. 13.2) |
 
@@ -392,10 +392,10 @@ Opakované nebo plánované off-label používání je nepřípustné; vyžaduje
 9.2 **Druhy klinických zkoušek ZP (MDR):**
 - a) klinická zkouška k prokázání shody (čl. 62 MDR) — **vyžaduje povolení SÚKL**;
 - b) následné klinické sledování po uvedení na trh (PMCF) prostředku s CE v rámci určeného účelu (čl. 74 MDR) — zahrnuje-li dodatečné invazivní nebo zatěžující postupy, **ohlášení SÚKL nejméně 30 dnů předem**;
-- c) jiné klinické zkoušky (čl. 82 MDR) — podléhají národní úpravě a posouzení SÚKL;
+- c) jiné klinické zkoušky (čl. 82 MDR, § 22 zákona č. 375/2022 Sb.) — **ohlášení SÚKL 60 dnů před zahájením** prostřednictvím ISZP; SÚKL může zahájení nepovolit;
 - u IVD studie funkční způsobilosti podle čl. 57 a násl. IVDR.
 
-Zařazení zkoušky určuje Komise s právníkem a správcem ZP; v pochybnostech se vyžádá stanovisko SÚKL. Provádění klinické zkoušky v rozporu s čl. 62 MDR je přestupkem s pokutou až 30 mil. Kč.
+Zařazení zkoušky určuje Komise s právníkem a správcem ZP; v pochybnostech se vyžádá stanovisko SÚKL. Provádění klinické zkoušky v rozporu s čl. 62 MDR nebo jiné klinické zkoušky v rozporu s čl. 82 MDR je přestupkem s pokutou až 30 mil. Kč.
 
 9.3 **Informovaný souhlas:** Subjekt hodnocení musí udělit **písemný informovaný souhlas**; jeho text je součástí dokumentace předkládané SÚKL a etické komisi.
 
@@ -560,7 +560,7 @@ Vstup do in-house režimu schvaluje **výhradně ředitel** na návrh Komise po 
 - d) zákaz využití dat k jinému účelu, minimalizace, šifrování při přenosu i uložení;
 - e) součinnost při výkonu práv subjektů údajů a při porušení zabezpečení.
 
-13.5 **Smluvní ujednání (přísně).** Smlouva s dodavatelem AI musí obsahovat alespoň následující ujednání; u **významného dodavatele** jsou ujednání podle **přílohy č. 5 vyhlášky č. 409/2025 Sb.** povinná ze zákona, u ostatních dodavatelů AI je poskytovatel vyžaduje touto směrnicí:
+13.5 **Smluvní ujednání (přísně).** Smlouva s dodavatelem AI musí obsahovat alespoň následující ujednání; u **významného dodavatele** musí smlouva obsahovat relevantní ujednání podle **přílohy č. 5 vyhlášky č. 409/2025 Sb.** (písm. a) až r)) ze zákona (§ 9 odst. 1 písm. f) vyhlášky), u ostatních dodavatelů AI je poskytovatel vyžaduje touto směrnicí:
 - a) zajištění důvěrnosti, integrity a dostupnosti včetně **mlčenlivosti**;
 - b) oprávnění poskytovatele užívat data; vlastnictví dat a výstupů AI náleží poskytovateli;
 - c) autorství a licence k programovému kódu;
